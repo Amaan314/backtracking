@@ -1,0 +1,46 @@
+/* Using Tailwind CSS via a CDN in the HTML, but this file is for custom styles */
+/* You can add any custom CSS here if needed. For now, we'll keep the core styles from the previous version. */
+
+/* Custom scrollbar for a more modern look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1f2937; /* gray-800 */
+}
+::-webkit-scrollbar-thumb {
+  background: #4b5563; /* gray-600 */
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280; /* gray-500 */
+}
+
+/* Style for the blinking cursor effect */
+.blinking-cursor {
+  display: inline-block;
+  width: 10px;
+  height: 1.2rem;
+  background-color: #f3f4f6; /* gray-100 */
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  from,
+  to {
+    background-color: transparent;
+  }
+  50% {
+    background-color: #f3f4f6;
+  } /* gray-100 */
+}
+
+/* Additional class for the rename icon to make it appear on hover */
+.user-list-item .rename-icon {
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.user-list-item:hover .rename-icon {
+  opacity: 1;
+}
